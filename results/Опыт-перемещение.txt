@@ -1,0 +1,6 @@
+KB-02. Перемещение карточки
+08.12.2026 · Kanboard 1.2.58 · локальный стенд Windows / PHP / SQLite
+Вход: карточка № 1.
+moveTaskPosition: Backlog → Work in progress.
+Повторное открытие доски и вызов getTask подтвердили колонку.
+Итог: пройдено.
